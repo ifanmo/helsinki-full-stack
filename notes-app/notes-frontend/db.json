@@ -1,0 +1,44 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "HTML is easy",
+      "important": true
+    },
+    {
+      "id": "2",
+      "content": "Browser can execute only JavaScript",
+      "important": true
+    },
+    {
+      "id": "3",
+      "content": "GET and POST are the most important methods of HTTP protocol",
+      "important": false
+    },
+    {
+      "id": "4",
+      "content": "My new note",
+      "important": true
+    },
+    {
+      "id": "4",
+      "content": "My new note",
+      "important": false
+    },
+    {
+      "id": "6",
+      "content": "My new note",
+      "important": false
+    },
+    {
+      "id": "7",
+      "content": "Learning promises next",
+      "important": true
+    },
+    {
+      "id": "8",
+      "content": "Learning CSS styling",
+      "important": true
+    }
+  ]
+}

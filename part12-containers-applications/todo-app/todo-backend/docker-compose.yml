@@ -1,0 +1,6 @@
+services:
+  app:
+    image: to-do-backend
+    build: .
+    ports: 
+      - 3000:3000

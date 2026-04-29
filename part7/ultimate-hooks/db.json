@@ -1,0 +1,79 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "content": "custom-hooks are awesome!"
+    },
+    {
+      "id": 2,
+      "content": "best feature ever <3"
+    },
+    {
+      "content": "new note",
+      "id": 3
+    },
+    {
+      "content": "second new note",
+      "id": 4
+    },
+    {
+      "content": "ffffff",
+      "id": 5
+    },
+    {
+      "content": "rrrrr",
+      "id": 6
+    },
+    {
+      "content": "rrrrr",
+      "id": 7
+    }
+  ],
+  "persons": [
+    {
+      "id": 1,
+      "name": "mluukkai",
+      "number": "040-5483923"
+    },
+    {
+      "id": 2,
+      "name": "hellas",
+      "number": "012-123123"
+    },
+    {
+      "name": "new person",
+      "number": "383032933209",
+      "id": 3
+    },
+    {
+      "name": "second new person",
+      "number": "second new person",
+      "id": 4
+    },
+    {
+      "name": "Working App",
+      "number": "29029322092",
+      "id": 5
+    },
+    {
+      "name": "ffff",
+      "number": "ffffff",
+      "id": 6
+    },
+    {
+      "name": "ffff",
+      "number": "ffffff",
+      "id": 7
+    },
+    {
+      "name": "ffff",
+      "number": "ffffff",
+      "id": 8
+    },
+    {
+      "name": "ffff",
+      "number": "ffffff",
+      "id": 9
+    }
+  ]
+}
